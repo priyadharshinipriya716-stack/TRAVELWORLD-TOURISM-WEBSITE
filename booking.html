@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Complete Your Booking</title>
+    <style>
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') no-repeat center center/cover;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 750px;
+    margin: 40px auto;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+h2 {
+    text-align: center;
+    color: #0a3d62;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #1e3799;
+    margin-bottom: 10px;
+}
+
+label {
+    font-weight: 600;
+    margin-top: 10px;
+    display: block;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #1e90ff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(30,144,255,0.5);
+}
+
+.section {
+    margin-top: 20px;
+    padding: 15px 20px;
+    background: #f8fbff;
+    border-left: 5px solid #1e90ff;
+    border-radius: 10px;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(45deg, #1e90ff, #3742fa);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.03);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+@media (max-width: 600px) {
+    .container {
+        margin: 20px;
+        padding: 20px;
+    }
+}
+</style>
+
+
+</head>
+<body>
+
+<div class="container">
+    <h2>Travel Booking & Payment</h2>
+
+<form action="db.php" method="POST">
+
+<!-- Personal Details -->
+<div class="section">
+    <h3>👤 Personal Details</h3>
+    <label>Full Name</label>
+    <input type="text" name="name" required>
+    <label>Email</label>
+    <input type="email" name="email" required>
+    <label>Phone Number</label>
+    <input type="tel" name="phone" required>
+</div>
+
+<!-- Flight Booking -->
+<div class="section">
+    <h3>✈ Flight Booking</h3>
+
+    <label>From</label>
+    <input type="text" name="from_city">
+
+    <label>To</label>
+    <select name="places">
+        <option>Paris, France</option>
+        <option>Tokyo, Japan</option>
+        <option>New York, USA</option>
+        <option>Dubai, UAE</option>
+        <option>Rome, Italy</option>
+        <option> Sydney, Australia</option>
+        <option>Cairo Egypt</option>
+        <option>Maldives</option>
+        <option>Swiss apls</option>
+        <option>Taj Mahal</option>
+        <option>Barcelona</option>
+        <option>Mount Everest</option>
+    </select>
+
+    <label>Travel Date</label>
+    <input type="date" name="travel_date">
+</div>
+
+<!-- Hotel Reservation -->
+<div class="section">
+    <h3>🏨 Hotel Reservation</h3>
+
+    <label>Hotel Name</label>
+    <input type="text" name="hotel_name">
+
+    <label>Check-in Date</label>
+    <input type="date" name="checkin">
+
+    <label>Check-out Date</label>
+    <input type="date" name="checkout">
+</div>
+
+<!-- Tour Package -->
+<div class="section">
+    <h3>🗺 Tour Package</h3>
+
+    <label>Select Package</label>
+    <select name="package">
+        <option>Beach Tour</option>
+        <option>Hill Station Tour</option>
+        <option>Adventure Tour</option>
+        <option>City Exploration</option>
+    </select>
+
+    <label>Number of Travelers</label>
+    <input type="number" name="travelers" min="1" value="1">
+</div>
+
+<!-- Payment -->
+<h3>Pay Using UPI</h3>
+
+<p>Scan this QR code and complete the payment</p>
+
+<div style="text-align:center; margin:20px 0;">
+    <img src="images/gpayqr.png" style="width:220px;">
+</div>
+
+<label>Enter UPI Transaction ID</label>
+<input type="text" name="upi_transaction" required>
+
+<button type="submit">Confirm Booking & Pay</button>
+
+</form>
+</div>
+
+
+</body>
+</html>

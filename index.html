@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel World</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <h2 class="logo">TravelWorld</h2>
+  <nav id="navbar">
+    <a href="#home">Home</a>
+    <a href="destination.html">Destinations</a>
+    <a href="#services">Services</a>
+    <a href="booking.html">Booking</a>
+    <a href="#contact">Contact</a>
+    <a href="admin.php">Admin</a>
+  </nav>
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+</header>
+
+<!-- HERO + SLIDER -->
+<section id="home" class="hero">
+  <div class="slider">
+    <div class="slides">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" />
+      <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" />
+      <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" />
+    </div>
+  </div>
+  <div class="hero-text">
+    <h1>Explore The World</h1>
+    <p>Your adventure begins here</p>
+    <button onclick="scrollToSection('destinations')">Discover More</button>
+  </div>
+</section>
+
+
+<!-- SERVICES -->
+<section id="services" class="section bg-light">
+  <h2>Our Services</h2>
+  <div class="cards">
+     <div class="card reveal"><h3>Flight Booking</h3></div>
+     <div class="card reveal"><h3>Hotel Reservation</h3></div>
+     <div class="card reveal"><h3>Tour Packages</h3></div>
+  </div>
+</section>
+<!-- CONTACT -->
+<section id="contact" class="section bg-light">
+  <h2>Contact Us</h2>
+  <p>Email: travelworld@email.com</p>
+</section>
+
+<footer>
+  <p>© 2026 TravelWorld | Adventure Awaits ✈️</p>
+</footer>
+
+<button id="topBtn" onclick="scrollToTop()">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
